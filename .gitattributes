@@ -1,0 +1,4 @@
+# Aucune conversion de fins de ligne : les fichiers LabVIEW doivent rester identiques à l'octet près.
+* -text
+*.vi binary
+*.ctl binary
